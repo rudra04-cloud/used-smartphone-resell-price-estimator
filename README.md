@@ -14,3 +14,8 @@ End-to-end machine learning regression project and Streamlit web app for estimat
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+
+## Team
+- Rudrarajsinh Chudasama (@rudra04-cloud)
+- Akarsh Singh (@akarsh82255-pixel)
